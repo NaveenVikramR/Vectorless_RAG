@@ -1,0 +1,524 @@
+{
+  "id": "L0_ROOT",
+  "level": 0,
+  "type": "document",
+  "title": "Contingency Planning Policy",
+  "metadata": {
+    "policy_number": "x.xx",
+    "effective_date": "MM/DD/YYYY",
+    "responsible_dept": "Chief Information Office and Information System Owners",
+    "references": [
+      "NIST SP 800-53a (CP)",
+      "NIST SP 800-16",
+      "NIST SP 800-34",
+      "NIST SP 800-50",
+      "NIST SP 800-84",
+      "NIST FIPS 199"
+    ],
+    "applicability": "All departments and users of IT resources and assets"
+  },
+  "summary": "Policy ensuring IT resources and information systems remain available during service disruptions. Covers contingency planning, training, testing, alternate sites, telecom services, backup, and recovery.",
+  "parent_id": null,
+  "children": [
+    {
+      "id": "L1_PURPOSE",
+      "level": 1,
+      "type": "section",
+      "title": "Purpose",
+      "summary": "Ensure normal IT resources and information systems are available during times of service disruption.",
+      "parent_id": "L0_ROOT",
+      "content": "To ensure that normal Information Technology (IT) resources and information systems are available during times of disruption of services.",
+      "children": []
+    },
+    {
+      "id": "L1_SEC1",
+      "level": 1,
+      "type": "section",
+      "title": "1. Contingency Plan",
+      "summary": "IT Department obligations for developing, distributing, coordinating, updating, communicating, and protecting the contingency plan.",
+      "parent_id": "L0_ROOT",
+      "children": [
+        {
+          "id": "L2_SEC1A",
+          "level": 2,
+          "type": "subsection",
+          "title": "1a. Plan Development",
+          "summary": "Develop a contingency plan in association with information system owner covering missions, recovery objectives, roles, business continuity, restoration, and annual review.",
+          "parent_id": "L1_SEC1",
+          "children": [
+            {
+              "id": "L3_SEC1A_I",
+              "level": 3,
+              "type": "clause",
+              "title": "1a.i \u2013 Essential Missions",
+              "summary": "Identify essential missions, business functions, and associated contingency requirements.",
+              "parent_id": "L2_SEC1A",
+              "content": "Identifies essential missions and business functions and associated contingency requirements.",
+              "children": []
+            },
+            {
+              "id": "L3_SEC1A_II",
+              "level": 3,
+              "type": "clause",
+              "title": "1a.ii \u2013 Recovery Objectives",
+              "summary": "Define recovery objectives, restoration priorities, and metrics.",
+              "parent_id": "L2_SEC1A",
+              "content": "Provides recovery objectives, restoration priorities, and metrics.",
+              "children": []
+            },
+            {
+              "id": "L3_SEC1A_III",
+              "level": 3,
+              "type": "clause",
+              "title": "1a.iii \u2013 Roles & Responsibilities",
+              "summary": "Address contingency roles, responsibilities, and assigned individuals with contact information.",
+              "parent_id": "L2_SEC1A",
+              "content": "Addresses contingency roles, responsibilities, assigned individuals with contact information.",
+              "children": []
+            },
+            {
+              "id": "L3_SEC1A_IV",
+              "level": 3,
+              "type": "clause",
+              "title": "1a.iv \u2013 Business Continuity",
+              "summary": "Maintain essential missions and business functions during system disruption, compromise, or failure.",
+              "parent_id": "L2_SEC1A",
+              "content": "Addresses maintaining essential missions and business functions despite an information system disruption, compromise, or failure.",
+              "children": []
+            },
+            {
+              "id": "L3_SEC1A_V",
+              "level": 3,
+              "type": "clause",
+              "title": "1a.v \u2013 Full System Restoration",
+              "summary": "Ensure eventual full system restoration without degrading original security safeguards.",
+              "parent_id": "L2_SEC1A",
+              "content": "Addresses eventual, full information system restoration without deterioration of the security safeguards originally planned and implemented.",
+              "children": []
+            },
+            {
+              "id": "L3_SEC1A_VI",
+              "level": 3,
+              "type": "clause",
+              "title": "1a.vi \u2013 Annual Review & Approval",
+              "summary": "Plan reviewed and approved by designated personnel and system owner management at least annually.",
+              "parent_id": "L2_SEC1A",
+              "content": "Is reviewed and approved by the [entity defined personnel or roles], and information system's owner management on at least an annual basis.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "L2_SEC1B",
+          "level": 2,
+          "type": "subsection",
+          "title": "1b. Plan Distribution",
+          "summary": "Distribute contingency plan copies to key contingency personnel identified by name or business role.",
+          "parent_id": "L1_SEC1",
+          "content": "Distribute copies of contingency plans to key contingency personnel, identified by name and/or by business role.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC1C",
+          "level": 2,
+          "type": "subsection",
+          "title": "1c. Incident Handling Coordination",
+          "summary": "Coordinate contingency planning activities with incident handling activities.",
+          "parent_id": "L1_SEC1",
+          "content": "Coordinate contingency planning activities with incident handling activities.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC1D",
+          "level": 2,
+          "type": "subsection",
+          "title": "1d. Plan Updates",
+          "summary": "Update the contingency plan to reflect changes in mission, system, environment, or problems found during implementation or testing.",
+          "parent_id": "L1_SEC1",
+          "content": "Update the contingency plan to address changes to the business owner's mission, information system, or environment of operation and problems encountered during contingency plan implementation, execution, or testing.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC1E",
+          "level": 2,
+          "type": "subsection",
+          "title": "1e. Change Communication",
+          "summary": "Communicate contingency plan changes to key contingency personnel by name or business role.",
+          "parent_id": "L1_SEC1",
+          "content": "Communicate contingency plan changes to key contingency personnel identified by name and/or by business role.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC1F",
+          "level": 2,
+          "type": "subsection",
+          "title": "1f. Plan Protection",
+          "summary": "Protect the contingency plan from unauthorized disclosure and modification.",
+          "parent_id": "L1_SEC1",
+          "content": "Protect the contingency plan from unauthorized disclosure and modification.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "L1_SEC2",
+      "level": 1,
+      "type": "section",
+      "title": "2. Contingency Training",
+      "summary": "IT Department obligations for providing role-based contingency training to all users, initially and at least biannually thereafter.",
+      "parent_id": "L0_ROOT",
+      "children": [
+        {
+          "id": "L2_SEC2A",
+          "level": 2,
+          "type": "subsection",
+          "title": "2a. Role-Based Training",
+          "summary": "Provide contingency training consistent with users' assigned roles and responsibilities.",
+          "parent_id": "L1_SEC2",
+          "content": "Provide contingency training to information system users consistent with assigned roles and responsibilities.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC2B",
+          "level": 2,
+          "type": "subsection",
+          "title": "2b. Training Frequency",
+          "summary": "Designated personnel receive training at least biannually, upon assuming a contingency role, and when required by system changes.",
+          "parent_id": "L1_SEC2",
+          "content": "Ensure designated personnel receive contingency training at least biannually of assuming a contingency role or responsibility, and when required by information system changes.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "L1_SEC3",
+      "level": 1,
+      "type": "section",
+      "title": "3. Contingency Plan Testing",
+      "summary": "Annual testing of the contingency plan using strategic and tactical simulation; review results, initiate corrective actions, and coordinate with related organisational plans.",
+      "parent_id": "L0_ROOT",
+      "children": [
+        {
+          "id": "L2_SEC3A",
+          "level": 2,
+          "type": "subsection",
+          "title": "3a. Annual Testing Requirement",
+          "summary": "Test the contingency plan at least annually based on the mission-critical nature of the business system.",
+          "parent_id": "L1_SEC3",
+          "content": "Test the contingency plan for the information system, as determined by the mission critical nature of the business system(s) no less than annually.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC3B",
+          "level": 2,
+          "type": "subsection",
+          "title": "3b. Simulation Approach",
+          "summary": "Use strategic and tactical planning during testing to simulate production systems and assess effectiveness and organisational readiness.",
+          "parent_id": "L1_SEC3",
+          "content": "Use strategic and tactical planning during testing to simulate a production information system to determine the effectiveness of the plan and the organizational readiness to execute the plan.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC3C",
+          "level": 2,
+          "type": "subsection",
+          "title": "3c. Review Test Results",
+          "summary": "Review the contingency plan test results.",
+          "parent_id": "L1_SEC3",
+          "content": "Review the contingency plan test results.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC3D",
+          "level": 2,
+          "type": "subsection",
+          "title": "3d. Corrective Actions",
+          "summary": "Initiate corrective actions as needed based on test results.",
+          "parent_id": "L1_SEC3",
+          "content": "Initiate corrective actions, as needed.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC3E",
+          "level": 2,
+          "type": "subsection",
+          "title": "3e. Coordination with Related Plans",
+          "summary": "Coordinate testing with organisational elements responsible for BCP, DRP, COOP, Crisis Comms, Critical Infrastructure, Cyber Incident Response, and Occupant Emergency Plans.",
+          "parent_id": "L1_SEC3",
+          "content": "Coordinate contingency plan testing with organizational elements responsible for related plans; plans related to contingency plans for information systems include, for example, Business Continuity Plans, Disaster Recovery Plans, Continuity of Operations Plans, Crisis Communications Plans, Critical Infrastructure Plans, Cyber Incident Response Plans, and Occupant Emergency Plans.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "L1_SEC4",
+      "level": 1,
+      "type": "section",
+      "title": "4. Alternate Storage Site",
+      "summary": "Establish an alternate storage site with equivalent security, geographic separation, and documented mitigation for accessibility problems.",
+      "parent_id": "L0_ROOT",
+      "children": [
+        {
+          "id": "L2_SEC4A",
+          "level": 2,
+          "type": "subsection",
+          "title": "4a. Site Establishment & Agreements",
+          "summary": "Establish alternate storage site with agreements for storage and retrieval of backup information.",
+          "parent_id": "L1_SEC4",
+          "content": "Establish an alternate storage site including necessary agreements to permit the storage and retrieval of information system backup information.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC4B",
+          "level": 2,
+          "type": "subsection",
+          "title": "4b. Security Equivalence",
+          "summary": "Alternate storage site must provide information security safeguards equivalent to the primary site.",
+          "parent_id": "L1_SEC4",
+          "content": "Ensure that the alternate storage site provides information security safeguards equivalent to that of the primary site.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC4C",
+          "level": 2,
+          "type": "subsection",
+          "title": "4c. Geographic Separation",
+          "summary": "Alternate site must be geographically separated from primary site to reduce shared threat exposure.",
+          "parent_id": "L1_SEC4",
+          "content": "Identify an alternate storage site that is separated from the primary storage site to reduce susceptibility to the same threats.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC4D",
+          "level": 2,
+          "type": "subsection",
+          "title": "4d. Accessibility Risk Mitigation",
+          "summary": "Document potential accessibility problems during area-wide disruptions and outline explicit mitigation actions.",
+          "parent_id": "L1_SEC4",
+          "content": "Identify and document potential accessibility problems to the alternate storage site in the event of an area-wide disruption or disaster and outline explicit mitigation actions.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "L1_SEC5",
+      "level": 1,
+      "type": "section",
+      "title": "5. Alternate Processing Site",
+      "summary": "Establish alternate processing site with equivalent security, geographic separation, necessary equipment/contracts, priority-of-service agreements, and documented accessibility mitigations.",
+      "parent_id": "L0_ROOT",
+      "children": [
+        {
+          "id": "L2_SEC5A",
+          "level": 2,
+          "type": "subsection",
+          "title": "5a. Site Establishment & RTO/RPO",
+          "summary": "Establish alternate processing site with agreements for transfer and resumption of operations within RTO/RPO when primary is unavailable.",
+          "parent_id": "L1_SEC5",
+          "content": "Establish an alternate processing site including necessary agreements to permit the transfer and resumption of the information system operations for essential missions/business functions within the time period consistent with recovery time and recovery point objectives when the primary processing capabilities are unavailable.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC5B",
+          "level": 2,
+          "type": "subsection",
+          "title": "5b. Equipment & Supplies",
+          "summary": "Ensure equipment and supplies required for transfer/resumption are available at the alternate site or deliverable within agreed timeframes.",
+          "parent_id": "L1_SEC5",
+          "content": "Ensure that equipment and supplies required to transfer and resume operations are available at the alternate processing site or contracts are in place to support delivery to the site within the agreed upon time period for transfer/resumption.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC5C",
+          "level": 2,
+          "type": "subsection",
+          "title": "5c. Security Equivalence",
+          "summary": "Alternate processing site must provide information security safeguards equivalent to the primary site.",
+          "parent_id": "L1_SEC5",
+          "content": "Ensure that the alternate processing site provides information security safeguards equivalent to that of the primary site.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC5D",
+          "level": 2,
+          "type": "subsection",
+          "title": "5d. Geographic Separation",
+          "summary": "Alternate processing site must be geographically separated to reduce shared threat susceptibility.",
+          "parent_id": "L1_SEC5",
+          "content": "Identify an alternate processing site that is separated from the primary processing site to reduce susceptibility to the same threats.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC5E",
+          "level": 2,
+          "type": "subsection",
+          "title": "5e. Accessibility Risk Mitigation",
+          "summary": "Identify potential accessibility problems in area-wide disruptions and outline explicit mitigation actions.",
+          "parent_id": "L1_SEC5",
+          "content": "Identify potential accessibility problems to the alternate processing site in the event of an area-wide disruption or disaster and outline explicit mitigation actions.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC5F",
+          "level": 2,
+          "type": "subsection",
+          "title": "5f. Priority-of-Service Agreements",
+          "summary": "Alternate processing site agreements must include priority-of-service provisions aligned to business objectives and availability requirements.",
+          "parent_id": "L1_SEC5",
+          "content": "Develop alternate processing site agreements that contain priority-of-service provisions in accordance with business objectives and availability requirements.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "L1_SEC6",
+      "level": 1,
+      "type": "section",
+      "title": "6. Telecommunications Services",
+      "summary": "Establish alternate telecom services with priority-of-service agreements and Telecommunications Service Priority (TSP) for national security emergency preparedness.",
+      "parent_id": "L0_ROOT",
+      "children": [
+        {
+          "id": "L2_SEC6A",
+          "level": 2,
+          "type": "subsection",
+          "title": "6a. Alternate Telecom Services",
+          "summary": "Establish alternate telecom services with agreements to resume operations within agreed RTO when primary capabilities are unavailable at primary or alternate sites.",
+          "parent_id": "L1_SEC6",
+          "content": "Establish alternate telecommunications services including necessary agreements to permit the resumption of information system operations for essential missions and business functions within agreed upon recovery timeframes when the primary telecommunications capabilities are unavailable at either the primary or alternate processing or storage sites.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC6B",
+          "level": 2,
+          "type": "subsection",
+          "title": "6b. Priority-of-Service Agreements",
+          "summary": "Primary and alternate telecom agreements must include priority-of-service provisions aligned to recovery objectives and availability requirements.",
+          "parent_id": "L1_SEC6",
+          "content": "Develop primary and alternate telecommunications service agreements that contain priority-of-service provisions in accordance with agreed upon recovery objectives and availability requirements.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC6C",
+          "level": 2,
+          "type": "subsection",
+          "title": "6c. Telecom Service Priority (TSP)",
+          "summary": "Request Telecommunications Service Priority for all national security emergency preparedness services when provided by a common carrier.",
+          "parent_id": "L1_SEC6",
+          "content": "Request Telecommunications Service Priority for all telecommunications services used for national security emergency preparedness in the event that the primary and/or alternate telecommunications services are provided by a common carrier.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "L1_SEC7",
+      "level": 1,
+      "type": "section",
+      "title": "7. Information System Backup",
+      "summary": "Conduct user-level, system-level, and documentation backups at defined frequencies; protect backup confidentiality/integrity/availability; and test backup media and integrity.",
+      "parent_id": "L0_ROOT",
+      "children": [
+        {
+          "id": "L2_SEC7A",
+          "level": 2,
+          "type": "subsection",
+          "title": "7a. User-Level Backups",
+          "summary": "Backup user-level information at frequency consistent with RTO and RPO.",
+          "parent_id": "L1_SEC7",
+          "content": "Conduct backups of user-level information contained in the information system defined by frequency consistent with recovery time and recovery point objectives.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC7B",
+          "level": 2,
+          "type": "subsection",
+          "title": "7b. System-Level Backups",
+          "summary": "Backup system-level information at frequency consistent with RTO and RPO.",
+          "parent_id": "L1_SEC7",
+          "content": "Conduct backups of system-level information contained in the information system defined by frequency consistent with recovery time and recovery point objectives.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC7C",
+          "level": 2,
+          "type": "subsection",
+          "title": "7c. Documentation Backups",
+          "summary": "Backup information system documentation including security-related documentation at frequency consistent with RTO/RPO.",
+          "parent_id": "L1_SEC7",
+          "content": "Conduct backups of information system documentation including security-related documentation defined by frequency consistent with recovery time and recovery point objectives.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC7D",
+          "level": 2,
+          "type": "subsection",
+          "title": "7d. Backup Protection",
+          "summary": "Protect confidentiality, integrity, and availability of backup information at storage locations.",
+          "parent_id": "L1_SEC7",
+          "content": "Protect the confidentiality, integrity, and availability of backup information at storage locations.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC7E",
+          "level": 2,
+          "type": "subsection",
+          "title": "7e. Backup Testing",
+          "summary": "Test backup information to verify media reliability and information integrity.",
+          "parent_id": "L1_SEC7",
+          "content": "Test backup information to verify media reliability and information integrity.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "L1_SEC8",
+      "level": 1,
+      "type": "section",
+      "title": "8. Information System Recovery and Reconstitution",
+      "summary": "Provide for system recovery to a known state after disruption/compromise/failure, and implement transaction recovery for transaction-based systems.",
+      "parent_id": "L0_ROOT",
+      "children": [
+        {
+          "id": "L2_SEC8A",
+          "level": 2,
+          "type": "subsection",
+          "title": "8a. Recovery to Known State",
+          "summary": "Provide recovery and reconstitution of the information system to a known state after disruption, compromise, or failure.",
+          "parent_id": "L1_SEC8",
+          "content": "Provide for the recovery and reconstitution of the information system to a known state after a disruption, compromise, or failure.",
+          "children": []
+        },
+        {
+          "id": "L2_SEC8B",
+          "level": 2,
+          "type": "subsection",
+          "title": "8b. Transaction Recovery",
+          "summary": "Transaction-based systems must implement transaction recovery.",
+          "parent_id": "L1_SEC8",
+          "content": "Provide that the information system implements transaction recovery for systems that are transaction-based.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "L1_COMPLIANCE",
+      "level": 1,
+      "type": "section",
+      "title": "Compliance",
+      "summary": "Violations may result in disciplinary action including discharge and civil/criminal penalties for employees; contract termination and access denial for non-employees.",
+      "parent_id": "L0_ROOT",
+      "content": "Employees who violate this policy may be subject to appropriate disciplinary action up to and including discharge as well as both civil and criminal penalties. Non-employees, including contractors, may be subject to termination of contractual agreements, denial of access to IT resources, and other actions as well as both civil and criminal penalties.",
+      "children": []
+    },
+    {
+      "id": "L1_EXCEPTIONS",
+      "level": 1,
+      "type": "section",
+      "title": "Policy Exceptions",
+      "summary": "Exception requests reviewed by CISO and CIO. Requestor must document scope, justification, risk, mitigation measures, and timeline for achieving compliance.",
+      "parent_id": "L0_ROOT",
+      "content": "Requests for exceptions to this policy shall be reviewed by the Chief Information Security Officer (CISO) and the Chief Information Officer (CIO). Requests must state scope, justification, potential risk, mitigation measures, and a timeframe for achieving minimum compliance.",
+      "children": []
+    }
+  ]
+}
